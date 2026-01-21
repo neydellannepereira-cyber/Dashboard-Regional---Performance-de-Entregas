@@ -46,6 +46,35 @@
             font-size: 1.1em;
         }
 
+        .update-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: 600;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            }
+            50% {
+                box-shadow: 0 4px 25px rgba(16, 185, 129, 0.5);
+            }
+        }
+
+        .update-badge .date {
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
         /* Cards de Resumo Geral */
         .summary-cards {
             display: grid;
@@ -593,6 +622,11 @@
                 Dashboard Regional - Performance de Entregas
             </h1>
             <p>Visão completa por região • Status atualizado</p>
+            <div class="update-badge">
+                <span>🕐</span>
+                <span>Dados atualizados até:</span>
+                <span class="date">21/01/2026</span>
+            </div>
         </div>
 
         <!-- Cards de Resumo Geral -->
